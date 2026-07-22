@@ -1,0 +1,3 @@
+ARCHIVO_JSON = "datos_inv.json"
+IVA_GENERAL = 0.15
+IVA_TECNOLOGIA = 0.12
